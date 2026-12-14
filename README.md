@@ -20,4 +20,5 @@ Building high-performance custom WordPress architectures, plugins, and browser t
 
 - **GitHub Organization:** [github.com/KindSoftUA](https://github.com/KindSoftUA)
 - **TechBehemoths:** [KindSoftUA Profile](https://techbehemoths.com/company/kindsoftua) 
-- **DesignRush:** [KindSoftUA on DesignRush](https://www.designrush.com/agency/profile/kindsoftua) 
+- **DesignRush:** [KindSoftUA on DesignRush](https://www.designrush.com/agency/profile/kindsoftua)
+- **Djinni:** [KindSoftUA on Djinni](https://djinni.co/jobs/company-kindsoftua/) 
