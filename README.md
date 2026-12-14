@@ -22,3 +22,5 @@ Building high-performance custom WordPress architectures, plugins, and browser t
 - **TechBehemoths:** [KindSoftUA Profile](https://techbehemoths.com/company/kindsoftua) 
 - **DesignRush:** [KindSoftUA on DesignRush](https://www.designrush.com/agency/profile/kindsoftua)
 - **Djinni:** [KindSoftUA on Djinni](https://djinni.co/jobs/company-kindsoftua/) 
+- **WebGuruAwards:** [WebGuruAwards](https://www.webguruawards.com/sites/kindsoftua-white-label-wordpress-dev-agency
+- **Gust Profile:** [Gust](https://gust.com/companies/kindsoftua)
