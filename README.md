@@ -19,6 +19,5 @@ Building high-performance custom WordPress architectures, plugins, and browser t
 ### Verified Profiles & Ecosystem
 
 - **GitHub Organization:** [github.com/KindSoftUA](https://github.com/KindSoftUA)
-- **Agency Website:** [kindsoftua.com](https://kindsoftua.com)
-- **TechBehemoths:** [KindSoftUA Profile](https://techbehemoths.com/) *(replace with your direct profile URL)*
-- **Contra:** [KindSoftUA on Contra](https://contra.com/) *(replace with your direct profile URL)*
+- **TechBehemoths:** [KindSoftUA Profile](https://techbehemoths.com/company/kindsoftua) 
+- **DesignRush:** [KindSoftUA on DesignRush](https://www.designrush.com/agency/profile/kindsoftua) 
